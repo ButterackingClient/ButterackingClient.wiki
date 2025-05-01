@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This translation was translated using AI and may contain inaccurate words.
+
 ### Automatic Installation Using Powershell  
 > [!NOTE]  
 > It is likely to work only on Windows 10 and Powershell 5.0 or higher  
