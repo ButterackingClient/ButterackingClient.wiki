@@ -7,7 +7,7 @@
 >  
 > Windows 7/8 users should follow the **manual installation method** below
 
-First, press the Windows key (or Start button), type **powershell**, and open the same Powershell (not x86, not ISE) as shown in the picture __with administrator privileges__
+First, press the Windows key (or Start button), type **powershell**, then right-click **Windows PowerShell** (not x86, not ISE) as shown in the picture and select __Run as administrator__
 
 ![image](https://github.com/user-attachments/assets/d09c690d-c125-455d-8287-0a4318418c11)
 
