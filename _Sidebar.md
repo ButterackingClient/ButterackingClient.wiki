@@ -1,5 +1,3 @@
-&nbsp;
-
 ### [🏠 Home](https://github.com/ButterackingClient/ButterackingClient/wiki)
 
 ***
@@ -10,5 +8,3 @@
 
 ### ❓ FAQ
 - [FAQ](https://localhost) -- COMING SOON
-
-&nbsp;
